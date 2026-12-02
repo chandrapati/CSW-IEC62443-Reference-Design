@@ -586,13 +586,13 @@ perl -pe 's/\b10\.\d{1,3}\.\d{1,3}\.\d{1,3}\b/10.REDACTED.0.0/g' \
 
 ## Related Frameworks
 
-- [NERC CIP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NERC-CIP/CSW-NERC-CIP-Technical-Runbook.md) —
+- [NERC CIP](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NERC-CIP/CSW-NERC-CIP-Reference-Design.md) —
   analogous IT/OT boundary evidence pattern for BES entities.
 - [NIST SP 800-82](https://csrc.nist.gov/publications/detail/sp/800-82/rev-3/final) —
   operational technology companion guidance (external).
-- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Technical-Runbook.md) —
+- [ISO/IEC 27001:2022](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/ISO-27001-2022/CSW-ISO27001-Reference-Design.md) —
   when plants pair 62443 with enterprise ISMS audits.
-- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Technical-Runbook.md) —
+- [NIST SP 800-207](https://github.com/chandrapati/CSW-Compliance-Reference-Designs/blob/main/NIST-800-207/CSW-NIST-800-207-Reference-Design.md) —
   zero trust patterns for conduit enforcement narratives.
 
 
@@ -656,4 +656,4 @@ values before delivery.*
 
 ---
 
-*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Mapping](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
+*Part of the Cisco Secure Workload compliance reference-design series. Umbrella index: [CSW-Compliance-Reference-Designs](https://github.com/chandrapati/CSW-Compliance-Reference-Designs).*
